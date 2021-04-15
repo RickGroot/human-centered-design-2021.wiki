@@ -16,7 +16,7 @@ Het is mogelijk om kleuren te gebruiken om verschillende emoties te highlighten,
 ## Afleidingen bij teksten
 Vermijd te veel afbeeldingen bij teksten. Hierdoor ben je snel afgeleid en dat is niet de bedoeling van een podcast. Ook is het verstandig om alle fonts hetzelfde te houden. Wel is het mogelijk om de font-weight, font-size en font-kleur aan te passen om iets een andere waarde te geven. Meerdere font types zorgt voornamelijk voor afleiding. Animaties zijn ook af te raden in teksten. Wat wel een mogelijkheid zou kunnen zijn is een animerende tekst naast de hoofd tekst zetten. Hierdoor is het verhaal in 1x te lezen maar zorgt de animatie ernaast voor wat extra toevoeging.
 
-## Must haves
+## Conclusies
 Uit dit gesprek zijn verschillende punten gekomen die handig zijn om toe te passen op mijn product. Hier heb ik een lijst van gemaakt:
 * Plaats stukken tekst in blokken per persoon
 * Gebruik kleur om personen te verduidelijken
