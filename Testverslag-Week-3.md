@@ -11,12 +11,18 @@ Wanneer je tekst woord voor woord neerzet wordt het heel moeilijk om alles te vo
 ## Add noncense 
 Darice is heel erg gefocust op nuttige interacties, en dus is het lastig om nog wat bijzonders toe te voegen aan de applicatie. Maar hovers en focus states duidelijk maken op een leuke manier vind ze wel een pluspunt, daar kan dus wel wat interessante interactie aan worden toegevoegd. Gifjes vind Darice wel een leuke toevoeging. Deze GIFs moeten wel weer van het scherm af na een bepaalde tijd, omdat dit veel afleid en dus niet handig is om lang naar te kijken. Het kan dus wel toegevoegd worden, zolang het niet te lang op het scherm staat. Een animatie van een pratend persoon is ook een goede toevoeging, dit geeft de podcast wat meer persoonlijkheid.  
 
-De teksten laten invoegen door middel van automatische timing heeft geen extra toevoeging, net als het toevoegen bij een button press. Het handigste is het laten zien van alle tekst in 1x. Darice vind scrollen zelf het handigst.
+Ik heb getest of Darice het fijn zou vinden om in plaats van zelf scrollen automatisch tekst blokken te laten zien, of het volgende blok laten zijn bij een button press zoals spatie. Deze twee tests vind Darice minder handig als gewoon het scrollen zelf. Hier heeft ze het meest aan en ze kan op deze manier zelf de snelheid bepalen. Het handigste is het laten zien van alle tekst in 1x, maar dit zorgt wel voor minder vette features.
 
 ## Onderscheid en homescherm
 Net als in de vorige test is het onderscheiden door middel van kleur een hele goede oplossing, en Darice is daar heel enthousiast bij. De tweede optie van onderscheid in mijn eigen ontwerp vond Darice ook mooier, dus deze ga ik toepassen op het uiteindelijke ontwerp (zie ontwerpen hieronder). 
+| ![Tekst v1][txt1] | ![Tekst v2][txt2] |
+|:---|:---|
+| Betere versie van kleur onderscheiding | Oude onderscheiding, minder veel onderscheid en volgens Darice minder interessant |
 
 Darice vind het handig om alle podcasts op 1 scherm te hebben. Dit scheelt scrollen en geeft een duidelijker overzicht. Layout 1 vind ze daarom ook beter, maar qua animatie gaat haar voorkeur uit naar layout 2. Ik ga deze twee dus samenvoegen bij het eind ontwerp. (Zie layout 1 & 2 hieronder)
+| ![Layout v1][lay1] | ![Layout v2][lay2] |
+|:---|:---|
+| Layout 1 heeft alles op 1 scherm staan, wat Darice fijner vindt | De interactie/vormgeving van layout 2 vind Darice leuker. |
 
 ## Conclusies
 * Kleur is geen goede omschrijving van toon
@@ -24,3 +30,8 @@ Darice vind het handig om alle podcasts op 1 scherm te hebben. Dit scheelt scrol
 * "Less is more", houd alles overzichtelijk
 * Gifjes zijn altijd leuk, zolang ze niet constant op het scherm blijven
 * Onderscheid door middel van kleur werkt heel goed
+
+[lay1]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/lay1.jpg?raw=true "Layout v1"
+[lay2]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/lay2.jpg?raw=true "Layout v2"
+[txt1]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/txt4.jpg?raw=true "Tekst v1"
+[txt2]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/txt3.jpg?raw=true "Tekst v2"
