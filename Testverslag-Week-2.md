@@ -10,8 +10,17 @@ Bij de uitwerkingen van Sanne is de raam als bovenste balk een goede optie. Dit 
 ## Spreekwolkjes
 De uitwerking van spreekwolkjes vind ze heel leuk. Het onderscheid tussen de sprekers wordt hier heel duidelijk door, en dat maakt het lezen dan weer makkelijker. De blokken links en rechts uitlijnen werkt goed, en is leuker dan gewoon uit elkaar plaatsen. Daarnaast kan er nog een verbetering komen in de namen van sprekers. Deze namen kunnen overzichtelijker worden neergezet, zoals bijvoorbeeld bij het project van Sanne. De kleuren maken het onderscheid van sprekers heel goed, maar het zou nog sterker zijn als dit gecombineerd kan worden met de naam of initialen.
 
+| ![Tekst v1][txt1] | ![Tekst v2][txt2] |
+|:---|:---|
+| Het verschillend uitlijnen van teksten is niet storend, en het is duidelijk wie wat zegt. | Dit onderscheid is minder mooi gemaakt, maar werkt evengoed wel. Optie 1 vindt Darice leuker. |
+
 ## Fonts
 Dit is op specifiek mijn uitwerking. Let op line height en op lettergrootte. Misschien is het leuk om dit de gebruiker te laten aanpassen, maar voor start is het handig om de line height en tekst grootte te verhogen. 
+
+## Handige links
+| ![Links v1][btn1] | ![Links v2][btn2] |
+|:---|:---|
+| Deze variant is netjes weggewerkt en valt niet heel erg op, waardoor de tekst dominant blijft | Deze versie is minder, omdat dit te veel in het zicht is en je afleid van de tekst, wat niet de bedoeling is. |
 
 ## Conclusies
 * Ze houdt meer van iconen dan kleuren bij stemvolumes en emoties
@@ -20,3 +29,9 @@ Dit is op specifiek mijn uitwerking. Let op line height en op lettergrootte. Mis
 * Combineer kleur onderscheiding met spreker naam
 * Darice legt veel nadruk op goed leesbare teksten
 * Iinteractie met dark modes en font instellingen is een goede toevoeging
+
+
+[btn1]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/btn1.jpg?raw=true "Links v1"
+[btn2]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/btn2.jpg?raw=true "Links v2"
+[txt1]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/txt1.jpg?raw=true "Tekst v1"
+[txt2]: https://github.com/rickgroot/human-centered-design-2021/blob/main/assets/txt2.jpg?raw=true "Tekst v2"
